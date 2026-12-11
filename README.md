@@ -17,7 +17,41 @@ My project experience spans **requirements gathering, business process modeling,
 
 *These include technologies used across academic projects. The descriptions below distinguish my individual contributions from team-wide work.*
 
-## 🚀 Featured Projects
+## 💻 Personal Projects
+
+These independent projects demonstrate how I build practical tools for business workflows, financial tracking, and event management.
+
+### 🌈 RainbowSticket — Creative Retail & Operations Platform
+
+A multi-workflow system for sticker retail, custom printing, inventory, production, sales shifts, artist payouts, and financial reporting.
+
+**Features:** Point-of-sale transactions, custom orders, stock and materials tracking, production workflows, role-based access, payout records, and management reports.
+
+**Focus:** Business process automation, operational controls, data integrity, and full-stack development.
+
+*Project repository is maintained under a separate account and is not currently linked publicly.*
+
+### 💰 Money Tracker — Personal Finance Management
+
+A full-stack application for recording financial transactions and managing account balances.
+
+**Features:** Account and transaction management, allowance tracking, authentication, activity/audit records, and report export.
+
+**Technologies:** Next.js, React, TypeScript, NestJS, TypeORM, PostgreSQL/SQLite.
+
+*Project repository is maintained under a separate account and is not currently linked publicly.*
+
+### 🏅 BadgeSync — Event Badge & Verification Platform
+
+A role-based event system in which gym leaders and challengers independently submit battle evidence. Matching, valid submissions result in digital badge awards.
+
+**Features:** Admin, gym leader, and challenger roles; Trainer Passport; replay and time validation; badge awards; audit trails.
+
+**Technologies:** Next.js, React, TypeScript, NestJS, JWT, Supabase/PostgreSQL.
+
+*The source repository is private; an overview is provided here without exposing its code.*
+
+## 🎓 Academic & Team Projects
 
 ### 📊 PAULUS — Financial Stewardship Analytics & Decision-Support System
 
